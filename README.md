@@ -24,6 +24,8 @@ sudo apt update
 sudo apt install openssh-server
 ```
 
+![SSH Installation](01-install-ssh.png)
+
 Start the SSH service:
 
 ```bash
@@ -36,11 +38,15 @@ Check the SSH service status:
 sudo systemctl status ssh
 ```
 
+![SSH Service Status](02-ssh-service.png)
+
 Find the Linux machine's IP address:
 
 ```bash
 hostname -I
 ```
+
+![Linux IP Address](03-linux-ip.png)
 
 ## 4. Windows Configuration
 
@@ -67,28 +73,27 @@ Replace:
 For example:
 
 ```powershell
-ssh amir@192.168.1.103
+ssh amir@192.168.1.100
 ```
 
 If this is your first connection, Windows may ask you to confirm the server's fingerprint.
 
 After confirmation, enter your Linux password when prompted.
 
-## 6. Conclusion
+![SSH Connection Example](04-ssh-connection.png)
+
+## 6. Connection Test
+
+To verify the connection, try running a Linux command from the Windows SSH session:
+
+```bash
+hostname
+```
+
+If the command executes successfully, you are connected to the Linux machine.
+
+## 7. Conclusion
 
 SSH provides a secure way to remotely access and manage Linux systems from Windows.
 
 This is a basic example of remote system administration using SSH.
-## 7. Connection Test
-
-After configuring SSH on both systems, the connection can be tested using Windows PowerShell.
-
-Run the following command:
-
-```powershell
-ssh username@192.168.1.100
-```
-
-If the connection is successful, you will be prompted to enter your Linux password.
-
-After authentication, you can access the Linux terminal remotely from Windows.
