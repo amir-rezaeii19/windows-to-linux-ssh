@@ -79,3 +79,16 @@ After confirmation, enter your Linux password when prompted.
 SSH provides a secure way to remotely access and manage Linux systems from Windows.
 
 This is a basic example of remote system administration using SSH.
+## 7. Connection Test
+
+After configuring SSH on both systems, the connection can be tested using Windows PowerShell.
+
+Run the following command:
+
+```powershell
+ssh username@192.168.1.100
+```
+
+If the connection is successful, you will be prompted to enter your Linux password.
+
+After authentication, you can access the Linux terminal remotely from Windows.
